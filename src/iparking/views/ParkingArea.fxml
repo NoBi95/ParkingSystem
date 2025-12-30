@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import java.net.URL?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.geometry.*?>
+
+<BorderPane xmlns="http://javafx.com/javafx/17"
+            xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="iparking.controller.ParkingController"
+            styleClass="pageRoot">
+
+    <stylesheets>
+        <URL value="@/iparking/css/pages.css"/>
+    </stylesheets>
+
+    <top>
+        <HBox spacing="10" alignment="CENTER_LEFT" styleClass="pageToolbar">
+            <TextField fx:id="searchField" promptText="Search slot..." styleClass="pageSearch" HBox.hgrow="ALWAYS"/>
+            <Pane HBox.hgrow="ALWAYS"/>
+            <Button fx:id="btnShowAll" text="All Slots" styleClass="btnPrimary"/>
+            <Button fx:id="btnShowAvailable" text="Available Only" styleClass="btnSuccess"/>
+            <Button fx:id="btnShowOccupied" text="Occupied Only" styleClass="btnDanger"/>
+        </HBox>
+    </top>
+
+    <center>
+        <ScrollPane fitToWidth="true" fitToHeight="true" pannable="true">
+            <content>
+                <TilePane fx:id="tileSlots" hgap="15" vgap="15" alignment="TOP_LEFT"
+                          prefTileWidth="160" prefTileHeight="130" prefWidth="Infinity">
+                    <padding>
+                        <Insets top="12" right="12" bottom="12" left="12"/>
+                    </padding>
+                </TilePane>
+            </content>
+        </ScrollPane>
+    </center>
+
+</BorderPane>

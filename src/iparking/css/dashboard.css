@@ -1,0 +1,249 @@
+/* =========================
+   IPARK DASHBOARD THEME (Blue Glass)
+   ========================= */
+
+.dashRoot{
+    -fx-font-family: "Segoe UI";
+    -fx-background-color: linear-gradient(to bottom right,
+        #030B1A 0%,
+        #061A3A 25%,
+        #0A2E63 55%,
+        #0E4BA6 80%,
+        #22B7FF 120%
+    );
+}
+
+/* ---------- Titles ---------- */
+.dashTitle{
+    -fx-text-fill: rgba(255,255,255,0.96);
+    -fx-font-size: 30px;
+    -fx-font-weight: 900;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.55), 18, 0.35, 0, 3);
+}
+.dashSubTitle{
+    -fx-text-fill: rgba(255,255,255,0.82);
+    -fx-font-size: 14px;
+    -fx-font-weight: 700;
+}
+
+/* ---------- ScrollPane (nav) ---------- */
+.navScroll{
+    -fx-background-color: transparent;
+    -fx-padding: 0;
+}
+.navScroll > .viewport{
+    -fx-background-color: transparent;
+}
+.navScroll .scroll-bar:horizontal,
+.navScroll .scroll-bar:vertical{
+    -fx-background-color: transparent;
+}
+.navScroll .increment-button,
+.navScroll .decrement-button{
+    -fx-background-color: transparent;
+    -fx-padding: 0;
+}
+
+/* ---------- Glass Bar (NAV container) ---------- */
+.glassBar{
+    -fx-background-radius: 22;
+    -fx-padding: 14 14 14 14;
+
+    /* REAL blue glass (not gray) */
+    -fx-background-color:
+        linear-gradient(to bottom,
+            rgba(255,255,255,0.14),
+            rgba(255,255,255,0.06)
+        );
+
+    -fx-border-color: rgba(255,255,255,0.16);
+    -fx-border-radius: 22;
+    -fx-border-width: 1;
+
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.55), 26, 0.28, 0, 10);
+}
+
+/* ---------- NAV Buttons ---------- */
+.navBtn{
+    -fx-cursor: hand;
+    -fx-background-radius: 999;
+    -fx-padding: 10 18;
+
+    -fx-font-size: 13px;
+    -fx-font-weight: 900;
+    -fx-text-fill: rgba(255,255,255,0.95);
+
+    /* glossy blue button */
+    -fx-background-color:
+        linear-gradient(to bottom,
+            rgba(70,170,255,0.30),
+            rgba(10,70,170,0.22)
+        );
+
+    -fx-border-color: rgba(255,255,255,0.14);
+    -fx-border-radius: 999;
+    -fx-border-width: 1;
+
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.45), 14, 0.22, 0, 5);
+}
+
+.navBtn:hover{
+    -fx-background-color:
+        linear-gradient(to bottom,
+            rgba(120,210,255,0.38),
+            rgba(20,90,190,0.28)
+        );
+    -fx-border-color: rgba(255,255,255,0.22);
+}
+
+.navBtn:pressed{
+    -fx-translate-y: 1;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.30), 10, 0.20, 0, 3);
+}
+
+/* ---------- Logout ---------- */
+.dangerBtn{
+    -fx-cursor: hand;
+    -fx-background-radius: 999;
+    -fx-padding: 10 18;
+
+    -fx-font-size: 13px;
+    -fx-font-weight: 900;
+    -fx-text-fill: white;
+
+    -fx-background-color:
+        linear-gradient(to bottom,
+            rgba(255,90,90,0.98),
+            rgba(220,30,30,0.92)
+        );
+
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.48), 16, 0.25, 0, 6);
+}
+
+.dangerBtn:hover{
+    -fx-background-color:
+        linear-gradient(to bottom,
+            rgba(255,110,110,1.0),
+            rgba(240,40,40,0.98)
+        );
+}
+
+/* ---------- Card Panels (chart + content) ---------- */
+.card{
+    -fx-background-radius: 26;
+    -fx-padding: 16;
+
+    /* blue tinted glass card */
+    -fx-background-color:
+        linear-gradient(to bottom right,
+            rgba(255,255,255,0.12),
+            rgba(120,200,255,0.05)
+        );
+
+    -fx-border-color: rgba(255,255,255,0.14);
+    -fx-border-radius: 26;
+    -fx-border-width: 1;
+
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.60), 30, 0.28, 0, 12);
+}
+
+/* ---------- Filter Chips ---------- */
+.chipBtn{
+    -fx-cursor: hand;
+    -fx-background-radius: 999;
+    -fx-padding: 10 18;
+
+    -fx-font-size: 12.5px;
+    -fx-font-weight: 900;
+    -fx-text-fill: rgba(255,255,255,0.95);
+
+    -fx-background-color: rgba(255,255,255,0.14);
+    -fx-border-color: rgba(255,255,255,0.16);
+    -fx-border-radius: 999;
+    -fx-border-width: 1;
+
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.40), 12, 0.20, 0, 4);
+}
+
+.chipBtn:hover{
+    -fx-background-color: rgba(255,255,255,0.22);
+    -fx-border-color: rgba(255,255,255,0.22);
+}
+
+/* These are just "tags" (your controller still sets active style) */
+.chipBlue{}
+.chipGreen{}
+.chipOrange{}
+
+/* ---------- Chart look (REMOVE gray, make it premium) ---------- */
+.dashChart, .chart{
+    -fx-background-color: transparent;
+}
+
+/* plot background should be dark blue glass, NOT gray */
+.chart-plot-background{
+    -fx-background-radius: 18;
+    -fx-background-color:
+        linear-gradient(to bottom right,
+            rgba(3,18,45,0.55),
+            rgba(0,0,0,0.25)
+        );
+}
+
+/* title / labels */
+.chart-title{
+    -fx-text-fill: rgba(255,255,255,0.95);
+    -fx-font-size: 18px;
+    -fx-font-weight: 900;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.55), 16, 0.30, 0, 2);
+}
+
+.axis-label{
+    -fx-text-fill: rgba(255,255,255,0.82);
+    -fx-font-weight: 800;
+}
+
+.axis-tick-label{
+    -fx-text-fill: rgba(255,255,255,0.78);
+    -fx-font-weight: 700;
+}
+
+/* grid lines softer */
+.chart-vertical-grid-lines,
+.chart-horizontal-grid-lines{
+    -fx-stroke: rgba(255,255,255,0.10);
+}
+
+/* legend glass */
+.chart-legend{
+    -fx-background-radius: 14;
+    -fx-padding: 10;
+    -fx-background-color: rgba(0,0,0,0.28);
+    -fx-border-color: rgba(255,255,255,0.10);
+    -fx-border-radius: 14;
+}
+.chart-legend-item{
+    -fx-text-fill: rgba(255,255,255,0.92);
+    -fx-font-weight: 800;
+}
+/* =========================
+   FORCE AXIS TICK LABELS WHITE (Week 1, Month, Year)
+   ========================= */
+
+.chart .axis .tick-label,
+.chart .axis-tick-label {
+    -fx-fill: white;        /* IMPORTANT for Text nodes */
+    -fx-text-fill: white;   /* backup */
+    -fx-font-weight: 800;
+}
+
+/* axis line + tick marks white too */
+.chart .axis .axis-line,
+.chart .axis .tick-mark {
+    -fx-stroke: rgba(255,255,255,0.85);
+}
+
+/* optional: axis label (Period, Count) brighter */
+.chart .axis-label {
+    -fx-text-fill: rgba(255,255,255,0.95);
+}

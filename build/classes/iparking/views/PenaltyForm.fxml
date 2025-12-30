@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import java.net.URL?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox spacing="20" alignment="CENTER"
+      xmlns="http://javafx.com/javafx/17"
+      xmlns:fx="http://javafx.com/fxml/1"
+      fx:controller="iparking.controller.PenaltyFormController"
+      styleClass="formRoot">
+
+    <stylesheets>
+        <URL value="@/iparking/css/forms.css"/>
+    </stylesheets>
+
+    <Label text="Penalty Form" styleClass="formTitle"/>
+
+    <TextField fx:id="txtPenaltyType" promptText="Penalty Type"
+               styleClass="formInput" prefWidth="260"/>
+
+    <TextField fx:id="txtAmount" promptText="Amount"
+               styleClass="formInput" prefWidth="260"/>
+
+    <HBox spacing="20" alignment="CENTER">
+        <Button fx:id="btnSave" text="Save" onAction="#handleSave"
+                styleClass="formBtn,btnSave"/>
+
+        <Button fx:id="btnCancel" text="Cancel" onAction="#handleCancel"
+                styleClass="formBtn,btnCancel"/>
+    </HBox>
+
+</VBox>

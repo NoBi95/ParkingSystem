@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import java.net.URL?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox spacing="20" alignment="CENTER"
+      xmlns="http://javafx.com/javafx/17"
+      xmlns:fx="http://javafx.com/fxml/1"
+      fx:controller="iparking.controller.VehicleFormController"
+      styleClass="formRoot">
+
+    <stylesheets>
+        <URL value="@/iparking/css/forms.css"/>
+    </stylesheets>
+
+    <Label text="Vehicle Form" styleClass="formTitle"/>
+
+    <TextField fx:id="txtPlate" promptText="Plate Number"
+               styleClass="formInput" prefWidth="260"/>
+
+    <TextField fx:id="txtColor" promptText="Color"
+               styleClass="formInput" prefWidth="260"/>
+
+    <ComboBox fx:id="cbVehicleType" promptText="Select Vehicle Type"
+              styleClass="formInput" prefWidth="200"/>
+
+    <TextField fx:id="txtFee" promptText="Fee Paid"
+               styleClass="formInput" prefWidth="260"/>
+
+    <HBox spacing="20" alignment="CENTER">
+        <Button fx:id="btnSave" text="Save"
+                styleClass="formBtn,btnSave"/>
+
+        <Button fx:id="btnCancel" text="Cancel"
+                styleClass="formBtn,btnCancel"/>
+    </HBox>
+
+</VBox>

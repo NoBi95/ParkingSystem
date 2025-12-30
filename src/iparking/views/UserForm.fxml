@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import java.net.URL?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox spacing="18" alignment="CENTER"
+      xmlns="http://javafx.com/javafx/17"
+      xmlns:fx="http://javafx.com/fxml/1"
+      fx:controller="iparking.controller.UserFormController"
+      styleClass="formRoot">
+
+    <stylesheets>
+        <URL value="@/iparking/css/forms.css"/>
+    </stylesheets>
+
+    <Label text="User Form" styleClass="formTitle"/>
+
+    <TextField fx:id="txtName" promptText="Name"
+               styleClass="formInput" prefWidth="260"/>
+
+    <TextField fx:id="txtAddress" promptText="Address"
+               styleClass="formInput" prefWidth="260"/>
+
+    <TextField fx:id="txtSchoolID" promptText="School ID"
+               styleClass="formInput" prefWidth="260"/>
+
+    <TextField fx:id="txtPhone" promptText="Phone"
+               styleClass="formInput" prefWidth="260"/>
+
+    <ComboBox fx:id="cbUserType" promptText="User Type"
+              styleClass="formInput" prefWidth="200"/>
+
+    <ComboBox fx:id="cbGender" promptText="Gender"
+              styleClass="formInput" prefWidth="200"/>
+
+    <HBox spacing="20" alignment="CENTER">
+        <Button fx:id="btnSave" text="Save"
+                styleClass="formBtn,btnSave"/>
+
+        <Button fx:id="btnCancel" text="Cancel"
+                styleClass="formBtn,btnCancel"/>
+    </HBox>
+
+</VBox>

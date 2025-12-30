@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import java.net.URL?>
+<?import javafx.scene.chart.BarChart?>
+<?import javafx.scene.chart.CategoryAxis?>
+<?import javafx.scene.chart.NumberAxis?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.ScrollPane?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.VBox?>
+
+<AnchorPane prefHeight="599.0" prefWidth="1339.0"
+            styleClass="dashRoot"
+            xmlns="http://javafx.com/javafx/24.0.1"
+            xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="iparking.controller.DashboardController">
+
+   <stylesheets>
+    <URL value="@../css/dashboard.css"/>
+</stylesheets>
+
+
+    <children>
+
+        <!-- Header -->
+        <VBox spacing="2" AnchorPane.leftAnchor="20" AnchorPane.rightAnchor="20" AnchorPane.topAnchor="12">
+            <children>
+                <Label text="IPARK SYSTEM" styleClass="dashTitle"/>
+               
+            </children>
+        </VBox>
+
+        <!-- Nav -->
+        <ScrollPane styleClass="navScroll"
+                    fitToHeight="true" fitToWidth="true"
+                    hbarPolicy="AS_NEEDED" vbarPolicy="NEVER"
+                    AnchorPane.leftAnchor="20" AnchorPane.rightAnchor="20" AnchorPane.topAnchor="70"
+                    prefHeight="62">
+
+            <content>
+                <HBox fx:id="navBar" spacing="12" styleClass="glassBar">
+                    <Button fx:id="btnAdmin" text="Admin" onAction="#openAdmin" styleClass="navBtn"/>
+                    <Button fx:id="btnUser" text="Users" onAction="#openUser" styleClass="navBtn"/>
+                    <Button fx:id="btnVehicleExpiry" text="Vehicle" onAction="#openVehicleExpiry" styleClass="navBtn"/>
+                    <Button fx:id="btnPenalty" text="Penalty" onAction="#openPenalty" styleClass="navBtn"/>
+                    <Button fx:id="btnOffense" text="Offense" onAction="#openOffense" styleClass="navBtn"/>
+                    <Button fx:id="btnEntry" text="Entry" onAction="#openEntry" styleClass="navBtn"/>
+                    <Button fx:id="btnParkingArea" text="Parking Area" onAction="#openParkingArea" styleClass="navBtn"/>
+                    <Button fx:id="btnLogout" text="Logout" onAction="#logout" styleClass="dangerBtn"/>
+                </HBox>
+            </content>
+        </ScrollPane>
+
+        <!-- Filter Buttons -->
+        <HBox fx:id="filterBox" alignment="CENTER_RIGHT" spacing="10"
+              AnchorPane.leftAnchor="20" AnchorPane.rightAnchor="20" AnchorPane.topAnchor="140"
+              prefHeight="40">
+            <Button fx:id="btnWeekly" text="Weekly" styleClass="chipBtn chipBlue"/>
+            <Button fx:id="btnMonthly" text="Monthly" styleClass="chipBtn chipGreen"/>
+            <Button fx:id="btnYearly" text="Yearly" styleClass="chipBtn chipOrange"/>
+        </HBox>
+
+        <!-- Chart Container -->
+        <AnchorPane fx:id="chartContainer" styleClass="card"
+                    AnchorPane.leftAnchor="20" AnchorPane.rightAnchor="20"
+                    AnchorPane.topAnchor="190" AnchorPane.bottomAnchor="20">
+
+            <BarChart fx:id="statisticsChart"
+                      title="Statistics Overview"
+                      legendVisible="true"
+                      AnchorPane.leftAnchor="16" AnchorPane.rightAnchor="16"
+                      AnchorPane.topAnchor="16" AnchorPane.bottomAnchor="16"
+                      styleClass="dashChart">
+                <xAxis>
+                    <CategoryAxis fx:id="xAxis" label="Period"/>
+                </xAxis>
+                <yAxis>
+                    <NumberAxis fx:id="yAxis" label="Count"/>
+                </yAxis>
+            </BarChart>
+        </AnchorPane>
+
+        <!-- Content Pane -->
+        <AnchorPane fx:id="contentPane" visible="false" styleClass="card"
+                    AnchorPane.leftAnchor="20" AnchorPane.rightAnchor="20"
+                    AnchorPane.topAnchor="190" AnchorPane.bottomAnchor="20"/>
+
+    </children>
+</AnchorPane>

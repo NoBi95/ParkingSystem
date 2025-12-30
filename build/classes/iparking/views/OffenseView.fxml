@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import java.net.URL?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<AnchorPane xmlns="http://javafx.com/javafx/17"
+            xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="iparking.controller.OffenseViewController"
+            styleClass="pageRoot">
+
+    <stylesheets>
+        <URL value="@/iparking/css/pages.css"/>
+    </stylesheets>
+
+    <HBox spacing="10"
+          AnchorPane.topAnchor="12"
+          AnchorPane.leftAnchor="12"
+          AnchorPane.rightAnchor="12"
+          alignment="CENTER_LEFT"
+          styleClass="pageToolbar">
+
+        <TextField fx:id="searchField" promptText="Search username or penalty..."
+                   styleClass="pageSearch" HBox.hgrow="ALWAYS"/>
+
+        <Pane HBox.hgrow="ALWAYS"/>
+
+        <Button fx:id="btnShowAll" text="All Offenses" styleClass="btnPrimary"/>
+        <Button fx:id="btnShowUnpaid" text="Unpaid Only" styleClass="btnDanger"/>
+        <Button fx:id="btnGenerateReport" text="Daily Report" styleClass="btnWarn"/>
+    </HBox>
+
+    <AnchorPane AnchorPane.topAnchor="70"
+                AnchorPane.leftAnchor="12"
+                AnchorPane.rightAnchor="12"
+                AnchorPane.bottomAnchor="12"
+                styleClass="pageCard">
+
+        <TableView fx:id="tableView"
+                   AnchorPane.topAnchor="10"
+                   AnchorPane.leftAnchor="10"
+                   AnchorPane.rightAnchor="10"
+                   AnchorPane.bottomAnchor="10"
+                   tableMenuButtonVisible="false">
+
+            <columns>
+                <TableColumn fx:id="colUser" text="User" prefWidth="200"/>
+                <TableColumn fx:id="colPenalty" text="Penalty Type" prefWidth="220"/>
+                <TableColumn fx:id="colAmount" text="Amount" prefWidth="140"/>
+                <TableColumn fx:id="colStatus" text="Status" prefWidth="140"/>
+                <TableColumn fx:id="colDate" text="Date" prefWidth="220"/>
+                <TableColumn fx:id="colAction" text="Action" prefWidth="180"/>
+            </columns>
+        </TableView>
+    </AnchorPane>
+
+</AnchorPane>

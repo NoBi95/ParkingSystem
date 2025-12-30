@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import java.net.URL?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<AnchorPane xmlns="http://javafx.com/javafx/17"
+            xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="iparking.controller.PenaltyController"
+            styleClass="pageRoot">
+
+    <stylesheets>
+        <URL value="@/iparking/css/pages.css"/>
+    </stylesheets>
+
+    <HBox spacing="10"
+          AnchorPane.topAnchor="12"
+          AnchorPane.leftAnchor="12"
+          AnchorPane.rightAnchor="12"
+          alignment="CENTER_LEFT"
+          styleClass="pageToolbar">
+
+        <TextField fx:id="txtSearch"
+                   promptText="Search Penalty Type..."
+                   styleClass="pageSearch"
+                   HBox.hgrow="ALWAYS"/>
+
+        <Region HBox.hgrow="ALWAYS"/>
+
+        <Button fx:id="btnAddPenalty" text="Add Penalty" styleClass="btnSuccess"/>
+        <Button fx:id="btnGenerateReport" text="Generate Report" onAction="#generateReport" styleClass="btnWarn"/>
+    </HBox>
+
+    <AnchorPane AnchorPane.topAnchor="70"
+                AnchorPane.leftAnchor="12"
+                AnchorPane.rightAnchor="12"
+                AnchorPane.bottomAnchor="12"
+                styleClass="pageCard">
+
+        <TableView fx:id="tblPenalty"
+                   AnchorPane.topAnchor="10"
+                   AnchorPane.leftAnchor="10"
+                   AnchorPane.rightAnchor="10"
+                   AnchorPane.bottomAnchor="10"
+                   tableMenuButtonVisible="true">
+
+            <columns>
+                <TableColumn fx:id="colPenaltyType" text="Penalty Type" prefWidth="420"/>
+                <TableColumn fx:id="colAmount" text="Amount" prefWidth="160"/>
+                <TableColumn fx:id="colActions" text="Actions" prefWidth="220"/>
+            </columns>
+        </TableView>
+    </AnchorPane>
+
+</AnchorPane>
